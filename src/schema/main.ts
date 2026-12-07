@@ -878,11 +878,8 @@ export interface components {
       gain_ref?: string
       /** Dose Per Frame */
       dose_per_frame?: number
-      /**
-       * Eer Fractionation File
-       * @default
-       */
-      eer_fractionation_file?: string
+      /** Eer Fractionation */
+      eer_fractionation?: number
       /**
        * Symmetry
        * @default
