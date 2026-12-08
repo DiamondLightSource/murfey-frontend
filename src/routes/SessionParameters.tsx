@@ -39,7 +39,7 @@ const nameLabelMap: Map<string, string> = new Map([
   ['dose_per_frame', 'Dose per frame [e\u207B / \u212B\u00B2]'],
   ['gain_ref', 'Gain Reference'],
   ['symmetry', 'Symmetry'],
-  ['eer_fractionation_file', 'EER fractionation file (for motion correction)'],
+  ['eer_fractionation', 'EER fractionation (for motion correction)'],
   ['run_class3d', 'Run 3D classification?'],
 ])
 
@@ -67,7 +67,7 @@ export const SessionParameters = () => {
   type EditableParameter =
     | 'gain_ref'
     | 'dose_per_frame'
-    | 'eer_fractionation_file'
+    | 'eer_fractionation'
     | 'symmetry'
     | 'run_class3d'
     | ''
@@ -91,8 +91,7 @@ export const SessionParameters = () => {
       gainRef: paramKey === 'gain_ref' ? paramValue : '',
       dosePerFrame:
         paramKey === 'dose_per_frame' ? parseFloat(paramValue) : null,
-      eerFractionationFile:
-        paramKey === 'eer_fractionation_file' ? paramValue : '',
+      eerFractionation: paramKey === 'eer_fractionation' ? paramValue : null,
       symmetry: paramKey === 'symmetry' ? paramValue : '',
       run_class3d: paramKey === 'run_class3d' ? paramValue : null,
     }
