@@ -91,7 +91,7 @@ export const SessionParameters = () => {
       gainRef: paramKey === 'gain_ref' ? paramValue : '',
       dosePerFrame:
         paramKey === 'dose_per_frame' ? parseFloat(paramValue) : null,
-      eerFractionation: paramKey === 'eer_fractionation' ? paramValue : '',
+      eerFractionation: paramKey === 'eer_fractionation' ? paramValue : null,
       symmetry: paramKey === 'symmetry' ? paramValue : '',
       run_class3d: paramKey === 'run_class3d' ? paramValue : null,
     }
